@@ -22,4 +22,4 @@ View: 5
 
 View: 6
 
-![view6](https://picasaweb.google.com/lh/photo/WhRZMonkh_V62vnzHFziJl0bSWSpY64zqJFYiFJlzxo?feat=directlink)
+![view6](https://lh3.googleusercontent.com/-v5nLv_cD1eE/VuWfCbriLhI/AAAAAAAAAf8/bFjoTDp7tQMt4lZv-qzpA7vDgyFdCS8FgCCo/s2048-Ic42/UI6.JPG)
